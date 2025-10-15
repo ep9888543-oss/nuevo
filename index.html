@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajo de CSS</title>
+   <style>
+    body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg,#667eea 0%,#764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin:0;
+    }
+    .tarjeta {
+        background-color:#764ba2;
+        width: 500px;
+        border-radius: 10px;
+        padding: 10px 50px;
+        box-shadow: 0 10px 30px rgba(230, 140, 6, 0.15);
+        transition: all 0.3s ease;
+    }
+
+    .nombre{
+        color:aqua;
+        text-align:end;
+        font-size: 32px;
+        margin-bottom: 15px;
+        border-bottom: 3px solid #5e345a;
+        padding-bottom: 15px;
+
+    }
+    .titulo{
+        color:hwb(248 87% 7%);
+        text-align: center;
+        font-size:20px;
+        margin-bottom: 30px;
+    }
+    .descripcion{
+        color:#e3e1f4;
+        text-align:right;
+        line-height: 2;
+        margin-bottom: 45px;
+    }
+    .contacto{
+        background-color: #d312ec;
+        padding: 20px;
+        border-radius: 12px;
+        border-left: 5px solid #010101;
+    }
+    .contacto p {
+    margin: 10px 0;
+    color:#e8dae7
+    }
+    .tarjeta:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 15px 40px rgba(174, 20, 20, 0.2);
+    }
+   </style>
+    
+
+   
+</head>
+<body>
+    <div class="tarjeta">
+        <h1 class="nombre">MEDINA PEREA KAREN LIZBETH</h1>
+        <h2 class="titulo"> Voy para Ingeniera Sistemas Computacionales</h2>
+        <p class="descripcion">Me encanta ver dramas</p>
+        <div class="contacto">
+            <p>km3236833@gmail.com</p>
+            <p>5592009425</p>
+        </div>
+    </div>
+</body>
+</html>
